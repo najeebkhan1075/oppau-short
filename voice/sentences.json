@@ -1,0 +1,147 @@
+{
+ "full_duration": 64.194583,
+ "sentence_sum_raw": 69.698708,
+ "scale": 0.9210297413260515,
+ "sentences": [
+  {
+   "sentence": "They used dynamite to loosen fertilizer that had set like plaster.",
+   "start": 0.0,
+   "end": 3.318,
+   "duration": 3.318,
+   "words": 11
+  },
+  {
+   "sentence": "In September nineteen twenty-one, BASF's Oppau plant made fertilizer for German fields.",
+   "start": 3.318,
+   "end": 8.0,
+   "duration": 4.682,
+   "words": 12
+  },
+  {
+   "sentence": "One silo held four thousand five hundred tonnes of ammonium sulfate and nitrate.",
+   "start": 8.0,
+   "end": 11.972,
+   "duration": 3.972,
+   "words": 13
+  },
+  {
+   "sentence": "Nitrate absorbed moisture, and the pile's weight squeezed it into plaster.",
+   "start": 11.972,
+   "end": 15.399,
+   "duration": 3.427,
+   "words": 11
+  },
+  {
+   "sentence": "Pickaxes were slow, entering risked burial, so workers used dynamite charges.",
+   "start": 15.399,
+   "end": 19.426,
+   "duration": 4.027,
+   "words": 11
+  },
+  {
+   "sentence": "They had fired twenty thousand charges without disaster.",
+   "start": 19.426,
+   "end": 21.87,
+   "duration": 2.444,
+   "words": 8
+  },
+  {
+   "sentence": "Tests suggested this half-and-half mixture would not explode.",
+   "start": 21.87,
+   "end": 25.106,
+   "duration": 3.236,
+   "words": 8
+  },
+  {
+   "sentence": "Luckily, only part would detonate.",
+   "start": 25.106,
+   "end": 27.113,
+   "duration": 2.008,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, it was not uniform.",
+   "start": 27.113,
+   "end": 29.203,
+   "duration": 2.089,
+   "words": 5
+  },
+  {
+   "sentence": "A drier process and nitrate-rich pockets may have made one spot sensitive.",
+   "start": 29.203,
+   "end": 32.984,
+   "duration": 3.781,
+   "words": 12
+  },
+  {
+   "sentence": "Like damp sugar set hard in a jar, except this stored chemical energy.",
+   "start": 32.984,
+   "end": 36.711,
+   "duration": 3.727,
+   "words": 13
+  },
+  {
+   "sentence": "At seven thirty-two on September twenty-first, two explosions came half a second apart.",
+   "start": 36.711,
+   "end": 40.902,
+   "duration": 4.191,
+   "words": 13
+  },
+  {
+   "sentence": "A tenth detonated, tearing a crater ninety metres wide, nineteen deep.",
+   "start": 40.902,
+   "end": 44.765,
+   "duration": 3.863,
+   "words": 11
+  },
+  {
+   "sentence": "It was heard in Munich, three hundred kilometres away.",
+   "start": 44.765,
+   "end": 47.073,
+   "duration": 2.308,
+   "words": 9
+  },
+  {
+   "sentence": "Eighty percent of Oppau's buildings were destroyed.",
+   "start": 47.073,
+   "end": 49.272,
+   "duration": 2.199,
+   "words": 7
+  },
+  {
+   "sentence": "Five hundred sixty-one people died; two thousand were injured.",
+   "start": 49.272,
+   "end": 52.316,
+   "duration": 3.045,
+   "words": 9
+  },
+  {
+   "sentence": "Seventy thousand mourners gathered in Ludwigshafen.",
+   "start": 52.316,
+   "end": 54.761,
+   "duration": 2.444,
+   "words": 6
+  },
+  {
+   "sentence": "BASF stopped that fertilizer until nineteen forty, with a changed process.",
+   "start": 54.761,
+   "end": 58.242,
+   "duration": 3.481,
+   "words": 11
+  },
+  {
+   "sentence": "Oppau rebuilt; a memorial keeps their memory.",
+   "start": 58.242,
+   "end": 60.55,
+   "duration": 2.308,
+   "words": 7
+  },
+  {
+   "sentence": "Twenty thousand safe firings were not proof: routine is not safety.",
+   "start": 60.55,
+   "end": 64.195,
+   "duration": 3.645,
+   "words": 11
+  }
+ ]
+}

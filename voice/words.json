@@ -1,0 +1,967 @@
+[
+ {
+  "word": "They",
+  "start": 0.0,
+  "end": 0.218
+ },
+ {
+  "word": "used",
+  "start": 0.258,
+  "end": 0.475
+ },
+ {
+  "word": "dynamite",
+  "start": 0.515,
+  "end": 0.907
+ },
+ {
+  "word": "to",
+  "start": 0.947,
+  "end": 1.078
+ },
+ {
+  "word": "loosen",
+  "start": 1.118,
+  "end": 1.423
+ },
+ {
+  "word": "fertilizer",
+  "start": 1.463,
+  "end": 1.942
+ },
+ {
+  "word": "that",
+  "start": 1.982,
+  "end": 2.2
+ },
+ {
+  "word": "had",
+  "start": 2.24,
+  "end": 2.414
+ },
+ {
+  "word": "set",
+  "start": 2.454,
+  "end": 2.628
+ },
+ {
+  "word": "like",
+  "start": 2.668,
+  "end": 2.886
+ },
+ {
+  "word": "plaster.",
+  "start": 2.926,
+  "end": 3.318
+ },
+ {
+  "word": "In",
+  "start": 3.318,
+  "end": 3.462
+ },
+ {
+  "word": "September",
+  "start": 3.502,
+  "end": 3.984
+ },
+ {
+  "word": "nineteen",
+  "start": 4.024,
+  "end": 4.458
+ },
+ {
+  "word": "twenty-one,",
+  "start": 4.498,
+  "end": 5.076
+ },
+ {
+  "word": "BASF's",
+  "start": 5.116,
+  "end": 5.454
+ },
+ {
+  "word": "Oppau",
+  "start": 5.494,
+  "end": 5.783
+ },
+ {
+  "word": "plant",
+  "start": 5.823,
+  "end": 6.112
+ },
+ {
+  "word": "made",
+  "start": 6.152,
+  "end": 6.393
+ },
+ {
+  "word": "fertilizer",
+  "start": 6.433,
+  "end": 6.964
+ },
+ {
+  "word": "for",
+  "start": 7.004,
+  "end": 7.196
+ },
+ {
+  "word": "German",
+  "start": 7.236,
+  "end": 7.574
+ },
+ {
+  "word": "fields.",
+  "start": 7.614,
+  "end": 8.0
+ },
+ {
+  "word": "One",
+  "start": 8.0,
+  "end": 8.172
+ },
+ {
+  "word": "silo",
+  "start": 8.212,
+  "end": 8.428
+ },
+ {
+  "word": "held",
+  "start": 8.468,
+  "end": 8.683
+ },
+ {
+  "word": "four",
+  "start": 8.723,
+  "end": 8.939
+ },
+ {
+  "word": "thousand",
+  "start": 8.979,
+  "end": 9.367
+ },
+ {
+  "word": "five",
+  "start": 9.407,
+  "end": 9.622
+ },
+ {
+  "word": "hundred",
+  "start": 9.662,
+  "end": 10.007
+ },
+ {
+  "word": "tonnes",
+  "start": 10.047,
+  "end": 10.349
+ },
+ {
+  "word": "of",
+  "start": 10.389,
+  "end": 10.518
+ },
+ {
+  "word": "ammonium",
+  "start": 10.558,
+  "end": 10.947
+ },
+ {
+  "word": "sulfate",
+  "start": 10.987,
+  "end": 11.331
+ },
+ {
+  "word": "and",
+  "start": 11.371,
+  "end": 11.544
+ },
+ {
+  "word": "nitrate.",
+  "start": 11.584,
+  "end": 11.972
+ },
+ {
+  "word": "Nitrate",
+  "start": 11.972,
+  "end": 12.295
+ },
+ {
+  "word": "absorbed",
+  "start": 12.335,
+  "end": 12.698
+ },
+ {
+  "word": "moisture,",
+  "start": 12.738,
+  "end": 13.142
+ },
+ {
+  "word": "and",
+  "start": 13.182,
+  "end": 13.343
+ },
+ {
+  "word": "the",
+  "start": 13.383,
+  "end": 13.544
+ },
+ {
+  "word": "pile's",
+  "start": 13.584,
+  "end": 13.867
+ },
+ {
+  "word": "weight",
+  "start": 13.907,
+  "end": 14.189
+ },
+ {
+  "word": "squeezed",
+  "start": 14.229,
+  "end": 14.593
+ },
+ {
+  "word": "it",
+  "start": 14.633,
+  "end": 14.754
+ },
+ {
+  "word": "into",
+  "start": 14.794,
+  "end": 14.995
+ },
+ {
+  "word": "plaster.",
+  "start": 15.035,
+  "end": 15.399
+ },
+ {
+  "word": "Pickaxes",
+  "start": 15.399,
+  "end": 15.817
+ },
+ {
+  "word": "were",
+  "start": 15.857,
+  "end": 16.09
+ },
+ {
+  "word": "slow,",
+  "start": 16.13,
+  "end": 16.409
+ },
+ {
+  "word": "entering",
+  "start": 16.449,
+  "end": 16.867
+ },
+ {
+  "word": "risked",
+  "start": 16.907,
+  "end": 17.233
+ },
+ {
+  "word": "burial,",
+  "start": 17.273,
+  "end": 17.645
+ },
+ {
+  "word": "so",
+  "start": 17.685,
+  "end": 17.824
+ },
+ {
+  "word": "workers",
+  "start": 17.864,
+  "end": 18.236
+ },
+ {
+  "word": "used",
+  "start": 18.276,
+  "end": 18.509
+ },
+ {
+  "word": "dynamite",
+  "start": 18.549,
+  "end": 18.967
+ },
+ {
+  "word": "charges.",
+  "start": 19.007,
+  "end": 19.426
+ },
+ {
+  "word": "They",
+  "start": 19.426,
+  "end": 19.616
+ },
+ {
+  "word": "had",
+  "start": 19.656,
+  "end": 19.807
+ },
+ {
+  "word": "fired",
+  "start": 19.847,
+  "end": 20.075
+ },
+ {
+  "word": "twenty",
+  "start": 20.115,
+  "end": 20.381
+ },
+ {
+  "word": "thousand",
+  "start": 20.421,
+  "end": 20.763
+ },
+ {
+  "word": "charges",
+  "start": 20.803,
+  "end": 21.107
+ },
+ {
+  "word": "without",
+  "start": 21.147,
+  "end": 21.45
+ },
+ {
+  "word": "disaster.",
+  "start": 21.49,
+  "end": 21.87
+ },
+ {
+  "word": "Tests",
+  "start": 21.87,
+  "end": 22.156
+ },
+ {
+  "word": "suggested",
+  "start": 22.196,
+  "end": 22.673
+ },
+ {
+  "word": "this",
+  "start": 22.713,
+  "end": 22.951
+ },
+ {
+  "word": "half-and-half",
+  "start": 22.991,
+  "end": 23.659
+ },
+ {
+  "word": "mixture",
+  "start": 23.699,
+  "end": 24.08
+ },
+ {
+  "word": "would",
+  "start": 24.12,
+  "end": 24.406
+ },
+ {
+  "word": "not",
+  "start": 24.446,
+  "end": 24.637
+ },
+ {
+  "word": "explode.",
+  "start": 24.677,
+  "end": 25.106
+ },
+ {
+  "word": "Luckily,",
+  "start": 25.106,
+  "end": 25.581
+ },
+ {
+  "word": "only",
+  "start": 25.621,
+  "end": 25.885
+ },
+ {
+  "word": "part",
+  "start": 25.925,
+  "end": 26.189
+ },
+ {
+  "word": "would",
+  "start": 26.229,
+  "end": 26.545
+ },
+ {
+  "word": "detonate.",
+  "start": 26.585,
+  "end": 27.113
+ },
+ {
+  "word": "Unluckily,",
+  "start": 27.113,
+  "end": 27.798
+ },
+ {
+  "word": "it",
+  "start": 27.838,
+  "end": 28.025
+ },
+ {
+  "word": "was",
+  "start": 28.065,
+  "end": 28.314
+ },
+ {
+  "word": "not",
+  "start": 28.354,
+  "end": 28.603
+ },
+ {
+  "word": "uniform.",
+  "start": 28.643,
+  "end": 29.203
+ },
+ {
+  "word": "A",
+  "start": 29.203,
+  "end": 29.292
+ },
+ {
+  "word": "drier",
+  "start": 29.332,
+  "end": 29.599
+ },
+ {
+  "word": "process",
+  "start": 29.639,
+  "end": 29.996
+ },
+ {
+  "word": "and",
+  "start": 30.036,
+  "end": 30.214
+ },
+ {
+  "word": "nitrate-rich",
+  "start": 30.254,
+  "end": 30.833
+ },
+ {
+  "word": "pockets",
+  "start": 30.873,
+  "end": 31.229
+ },
+ {
+  "word": "may",
+  "start": 31.269,
+  "end": 31.448
+ },
+ {
+  "word": "have",
+  "start": 31.488,
+  "end": 31.71
+ },
+ {
+  "word": "made",
+  "start": 31.75,
+  "end": 31.973
+ },
+ {
+  "word": "one",
+  "start": 32.013,
+  "end": 32.191
+ },
+ {
+  "word": "spot",
+  "start": 32.231,
+  "end": 32.454
+ },
+ {
+  "word": "sensitive.",
+  "start": 32.494,
+  "end": 32.984
+ },
+ {
+  "word": "Like",
+  "start": 32.984,
+  "end": 33.213
+ },
+ {
+  "word": "damp",
+  "start": 33.253,
+  "end": 33.481
+ },
+ {
+  "word": "sugar",
+  "start": 33.521,
+  "end": 33.796
+ },
+ {
+  "word": "set",
+  "start": 33.836,
+  "end": 34.019
+ },
+ {
+  "word": "hard",
+  "start": 34.059,
+  "end": 34.287
+ },
+ {
+  "word": "in",
+  "start": 34.327,
+  "end": 34.465
+ },
+ {
+  "word": "a",
+  "start": 34.505,
+  "end": 34.596
+ },
+ {
+  "word": "jar,",
+  "start": 34.636,
+  "end": 34.865
+ },
+ {
+  "word": "except",
+  "start": 34.905,
+  "end": 35.225
+ },
+ {
+  "word": "this",
+  "start": 35.265,
+  "end": 35.494
+ },
+ {
+  "word": "stored",
+  "start": 35.534,
+  "end": 35.854
+ },
+ {
+  "word": "chemical",
+  "start": 35.894,
+  "end": 36.305
+ },
+ {
+  "word": "energy.",
+  "start": 36.345,
+  "end": 36.711
+ },
+ {
+  "word": "At",
+  "start": 36.711,
+  "end": 36.838
+ },
+ {
+  "word": "seven",
+  "start": 36.878,
+  "end": 37.131
+ },
+ {
+  "word": "thirty-two",
+  "start": 37.171,
+  "end": 37.634
+ },
+ {
+  "word": "on",
+  "start": 37.674,
+  "end": 37.801
+ },
+ {
+  "word": "September",
+  "start": 37.841,
+  "end": 38.263
+ },
+ {
+  "word": "twenty-first,",
+  "start": 38.303,
+  "end": 38.893
+ },
+ {
+  "word": "two",
+  "start": 38.933,
+  "end": 39.102
+ },
+ {
+  "word": "explosions",
+  "start": 39.142,
+  "end": 39.605
+ },
+ {
+  "word": "came",
+  "start": 39.645,
+  "end": 39.856
+ },
+ {
+  "word": "half",
+  "start": 39.896,
+  "end": 40.107
+ },
+ {
+  "word": "a",
+  "start": 40.147,
+  "end": 40.232
+ },
+ {
+  "word": "second",
+  "start": 40.272,
+  "end": 40.567
+ },
+ {
+  "word": "apart.",
+  "start": 40.607,
+  "end": 40.902
+ },
+ {
+  "word": "A",
+  "start": 40.902,
+  "end": 40.999
+ },
+ {
+  "word": "tenth",
+  "start": 41.039,
+  "end": 41.332
+ },
+ {
+  "word": "detonated,",
+  "start": 41.372,
+  "end": 41.909
+ },
+ {
+  "word": "tearing",
+  "start": 41.949,
+  "end": 42.339
+ },
+ {
+  "word": "a",
+  "start": 42.379,
+  "end": 42.476
+ },
+ {
+  "word": "crater",
+  "start": 42.516,
+  "end": 42.858
+ },
+ {
+  "word": "ninety",
+  "start": 42.898,
+  "end": 43.239
+ },
+ {
+  "word": "metres",
+  "start": 43.279,
+  "end": 43.621
+ },
+ {
+  "word": "wide,",
+  "start": 43.661,
+  "end": 43.954
+ },
+ {
+  "word": "nineteen",
+  "start": 43.994,
+  "end": 44.433
+ },
+ {
+  "word": "deep.",
+  "start": 44.473,
+  "end": 44.765
+ },
+ {
+  "word": "It",
+  "start": 44.765,
+  "end": 44.874
+ },
+ {
+  "word": "was",
+  "start": 44.914,
+  "end": 45.058
+ },
+ {
+  "word": "heard",
+  "start": 45.098,
+  "end": 45.315
+ },
+ {
+  "word": "in",
+  "start": 45.355,
+  "end": 45.463
+ },
+ {
+  "word": "Munich,",
+  "start": 45.503,
+  "end": 45.793
+ },
+ {
+  "word": "three",
+  "start": 45.833,
+  "end": 46.049
+ },
+ {
+  "word": "hundred",
+  "start": 46.089,
+  "end": 46.379
+ },
+ {
+  "word": "kilometres",
+  "start": 46.419,
+  "end": 46.816
+ },
+ {
+  "word": "away.",
+  "start": 46.856,
+  "end": 47.073
+ },
+ {
+  "word": "Eighty",
+  "start": 47.073,
+  "end": 47.337
+ },
+ {
+  "word": "percent",
+  "start": 47.377,
+  "end": 47.678
+ },
+ {
+  "word": "of",
+  "start": 47.718,
+  "end": 47.831
+ },
+ {
+  "word": "Oppau's",
+  "start": 47.871,
+  "end": 48.172
+ },
+ {
+  "word": "buildings",
+  "start": 48.212,
+  "end": 48.589
+ },
+ {
+  "word": "were",
+  "start": 48.629,
+  "end": 48.817
+ },
+ {
+  "word": "destroyed.",
+  "start": 48.857,
+  "end": 49.272
+ },
+ {
+  "word": "Five",
+  "start": 49.272,
+  "end": 49.488
+ },
+ {
+  "word": "hundred",
+  "start": 49.528,
+  "end": 49.874
+ },
+ {
+  "word": "sixty-one",
+  "start": 49.914,
+  "end": 50.346
+ },
+ {
+  "word": "people",
+  "start": 50.386,
+  "end": 50.689
+ },
+ {
+  "word": "died;",
+  "start": 50.729,
+  "end": 50.989
+ },
+ {
+  "word": "two",
+  "start": 51.029,
+  "end": 51.202
+ },
+ {
+  "word": "thousand",
+  "start": 51.242,
+  "end": 51.631
+ },
+ {
+  "word": "were",
+  "start": 51.671,
+  "end": 51.887
+ },
+ {
+  "word": "injured.",
+  "start": 51.927,
+  "end": 52.316
+ },
+ {
+  "word": "Seventy",
+  "start": 52.316,
+  "end": 52.662
+ },
+ {
+  "word": "thousand",
+  "start": 52.702,
+  "end": 53.09
+ },
+ {
+  "word": "mourners",
+  "start": 53.13,
+  "end": 53.518
+ },
+ {
+  "word": "gathered",
+  "start": 53.558,
+  "end": 53.947
+ },
+ {
+  "word": "in",
+  "start": 53.987,
+  "end": 54.116
+ },
+ {
+  "word": "Ludwigshafen.",
+  "start": 54.156,
+  "end": 54.761
+ },
+ {
+  "word": "BASF",
+  "start": 54.761,
+  "end": 54.966
+ },
+ {
+  "word": "stopped",
+  "start": 55.006,
+  "end": 55.335
+ },
+ {
+  "word": "that",
+  "start": 55.375,
+  "end": 55.58
+ },
+ {
+  "word": "fertilizer",
+  "start": 55.62,
+  "end": 56.072
+ },
+ {
+  "word": "until",
+  "start": 56.112,
+  "end": 56.358
+ },
+ {
+  "word": "nineteen",
+  "start": 56.398,
+  "end": 56.768
+ },
+ {
+  "word": "forty,",
+  "start": 56.808,
+  "end": 57.096
+ },
+ {
+  "word": "with",
+  "start": 57.136,
+  "end": 57.341
+ },
+ {
+  "word": "a",
+  "start": 57.381,
+  "end": 57.463
+ },
+ {
+  "word": "changed",
+  "start": 57.503,
+  "end": 57.832
+ },
+ {
+  "word": "process.",
+  "start": 57.872,
+  "end": 58.242
+ },
+ {
+  "word": "Oppau",
+  "start": 58.242,
+  "end": 58.511
+ },
+ {
+  "word": "rebuilt;",
+  "start": 58.551,
+  "end": 58.956
+ },
+ {
+  "word": "a",
+  "start": 58.996,
+  "end": 59.086
+ },
+ {
+  "word": "memorial",
+  "start": 59.126,
+  "end": 59.531
+ },
+ {
+  "word": "keeps",
+  "start": 59.571,
+  "end": 59.84
+ },
+ {
+  "word": "their",
+  "start": 59.88,
+  "end": 60.15
+ },
+ {
+  "word": "memory.",
+  "start": 60.19,
+  "end": 60.55
+ },
+ {
+  "word": "Twenty",
+  "start": 60.55,
+  "end": 60.884
+ },
+ {
+  "word": "thousand",
+  "start": 60.924,
+  "end": 61.353
+ },
+ {
+  "word": "safe",
+  "start": 61.393,
+  "end": 61.632
+ },
+ {
+  "word": "firings",
+  "start": 61.672,
+  "end": 62.053
+ },
+ {
+  "word": "were",
+  "start": 62.093,
+  "end": 62.332
+ },
+ {
+  "word": "not",
+  "start": 62.372,
+  "end": 62.563
+ },
+ {
+  "word": "proof:",
+  "start": 62.603,
+  "end": 62.937
+ },
+ {
+  "word": "routine",
+  "start": 62.977,
+  "end": 63.359
+ },
+ {
+  "word": "is",
+  "start": 63.399,
+  "end": 63.542
+ },
+ {
+  "word": "not",
+  "start": 63.582,
+  "end": 63.773
+ },
+ {
+  "word": "safety.",
+  "start": 63.813,
+  "end": 64.195
+ }
+]

@@ -1,0 +1,86 @@
+{
+ "duration_s": 64.195,
+ "flash": [
+  100,
+  104
+ ],
+ "fps": 30,
+ "note": "1 hook silo interior: dynamite in plaster pile, workers, small loosening puff, 2 setting BASF Oppau plant, chimneys, silos, fields (flash at 100), 3 one silo 4,500 tonnes: huge pile, tiny workers, sacks, 4 nitrate absorbs moisture, pile squeezed to plaster, cracks, 5 pickaxes slow, dynamite charges placed in pile, 6 twenty thousand firings tally board + lab tests said safe, 7 luckily only part / unluckily not uniform: amber pockets appear, 8 drier process, nitrate-rich pocket pulses, 9 damp sugar jar analogy at home, energy glow, 10 dawn town clock tower 07:32, two distant explosions, smoke column golden, 11 crater aerial, rubble, broken silo walls, smoke, 12 heard in Munich: sound rings to distant skyline, damaged houses, 13 561 died, seventy thousand mourners, memorial candles/flowers golden, 14 BASF stopped that fertilizer, gate closes then changed process, 15 rebuilt Oppau, memorial obelisk, flowers, routine is not safety golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 100
+  },
+  {
+   "id": 2,
+   "a": 100,
+   "b": 240
+  },
+  {
+   "id": 3,
+   "a": 240,
+   "b": 359
+  },
+  {
+   "id": 4,
+   "a": 359,
+   "b": 462
+  },
+  {
+   "id": 5,
+   "a": 462,
+   "b": 583
+  },
+  {
+   "id": 6,
+   "a": 583,
+   "b": 753
+  },
+  {
+   "id": 7,
+   "a": 753,
+   "b": 876
+  },
+  {
+   "id": 8,
+   "a": 876,
+   "b": 990
+  },
+  {
+   "id": 9,
+   "a": 990,
+   "b": 1101
+  },
+  {
+   "id": 10,
+   "a": 1101,
+   "b": 1227
+  },
+  {
+   "id": 11,
+   "a": 1227,
+   "b": 1343
+  },
+  {
+   "id": 12,
+   "a": 1343,
+   "b": 1478
+  },
+  {
+   "id": 13,
+   "a": 1478,
+   "b": 1643
+  },
+  {
+   "id": 14,
+   "a": 1643,
+   "b": 1747
+  },
+  {
+   "id": 15,
+   "a": 1747,
+   "b": 1926
+  }
+ ]
+}
